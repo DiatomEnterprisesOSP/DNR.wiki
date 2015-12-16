@@ -19,6 +19,7 @@ Web: www.diatomenterprises.com
 or www.diatommobile.com 
 
 **Team members:**
+
 Gleb Barkov
 
 Slava Dubovicky
