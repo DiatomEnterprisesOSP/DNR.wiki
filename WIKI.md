@@ -64,6 +64,8 @@ _Artur Sosin_
 [Google groups](https://groups.google.com/forum/#!forum/pwop)
  
 [Google+](https://plus.google.com/109933616734471768322)
+
+[Slack](https://pwop.slack.com/)
  
 Email: PWOP@diatomenterprises.com 
 
