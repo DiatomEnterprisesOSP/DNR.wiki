@@ -1,4 +1,4 @@
-Welcome to the PWOP wiki!
+### Welcome to the PWOP wiki!
 
 ## Description
 
@@ -20,8 +20,12 @@ or www.diatommobile.com
 
 ## Community
 
-Google group: https://groups.google.com/forum/#!forum/pwop 
+Google group: https://groups.google.com/forum/#!forum/pwop
+ 
 Google+: 
-irc: 
+
+irc:
+ 
 Email: PWOP@diatomenterprises.com 
+
  
