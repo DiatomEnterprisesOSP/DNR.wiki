@@ -19,13 +19,13 @@ For Android users [Play Market](https://play.google.com/store/apps/details?id=co
 
 **Members:**
 
-_Gleb Barkov_
+__Gleb Barkov_
 
-_Slava Dubovicky_
+[Slava Dubovitsky](https://lv.linkedin.com/in/vyacheslav-dubovitsky-13524016)
 
 _Artur Sosin_
 
-_Evgueny Lemasov_
+[Evgueny Lemasov](https://www.linkedin.com/in/lemasov)
 
 
 
