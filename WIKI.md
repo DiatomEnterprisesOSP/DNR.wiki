@@ -4,6 +4,7 @@ PWOP is an open source project developed by DiatomEnterprises as cross-platform 
 
 ## Development tools
 ## Dependencies
+## License
 ## PWOP in markets
 For iOS users [App Store](https://itunes.apple.com/us/podcast/.net-rocks!/id130068596?mt=2)
 
