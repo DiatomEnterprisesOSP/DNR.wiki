@@ -16,7 +16,7 @@ If you are a developer and you are wondering why to join us, please read [this a
 
 [MvvmCross](https://github.com/MvvmCross/MvvmCross)
 
-Xamarin.Android/Windows/iOS
+[Xamarin.Android/Windows/iOS](https://xamarin.com/platform)
 
 ## License
 
