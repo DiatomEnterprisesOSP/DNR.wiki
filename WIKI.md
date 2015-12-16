@@ -5,11 +5,11 @@ PWOP is an open source project developed by DiatomEnterprises as cross-platform 
 ## Development tools
 ## Dependencies
 ## PWOP in markets
-[App Store](https://itunes.apple.com/us/podcast/.net-rocks!/id130068596?mt=2)
+For iOS users [App Store](https://itunes.apple.com/us/podcast/.net-rocks!/id130068596?mt=2)
 
-[Windows Store](https://www.microsoft.com/en-us/store/apps/net-rocks/9nblggh0b1gd)
+For WinPhone users [Windows Store](https://www.microsoft.com/en-us/store/apps/net-rocks/9nblggh0b1gd)
 
-[Play Market](https://play.google.com/store/apps/details?id=com.diatomenterprises.dotnetrocks&amp;hl=en)
+For Android users [Play Market](https://play.google.com/store/apps/details?id=com.diatomenterprises.dotnetrocks&amp;hl=en)
 
 ## Team members
 
@@ -22,15 +22,15 @@ _Contact information:_
 Web: www.diatomenterprises.com
 or www.diatommobile.com 
 
-**Team members:**
+**Team:**
 
-Gleb Barkov
+_Gleb Barkov_
 
-Slava Dubovicky
+_Slava Dubovicky_
 
-Artur Sosin
+_Artur Sosin_
 
-Evgueny Lemasov
+_Evgueny Lemasov_
 
 
 
