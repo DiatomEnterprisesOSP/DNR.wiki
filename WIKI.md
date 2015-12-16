@@ -27,7 +27,7 @@ For Android users [Play Market](https://play.google.com/store/apps/details?id=co
 
 **Maintainer:** DiatomEnterprises 
 
-**Contact information:** To find more information about DiatomEnterprises please visit our [home page](www.diatomenterprises.com) or [mobile department](www.diatommobile.com) page.
+**Contact information:** To find more information about DiatomEnterprises please visit our [home page](http://www.diatomenterprises.com) or [mobile department](http://www.diatommobile.com) page.
 
 **Members:**
 
