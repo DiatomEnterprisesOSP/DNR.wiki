@@ -18,6 +18,16 @@ _Contact information:_
 Web: www.diatomenterprises.com
 or www.diatommobile.com 
 
+**Team members:**
+Gleb Barkov
+
+Slava Dubovicky
+
+Artur Sosin
+
+Evgueny Lemasov
+
+
 
 ## Community
 
