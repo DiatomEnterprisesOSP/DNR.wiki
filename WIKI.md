@@ -13,15 +13,11 @@ For Android users [Play Market](https://play.google.com/store/apps/details?id=co
 
 ## Team members
 
-**Maintainer:** 
+**Maintainer:** DiatomEnterprises 
 
-# DiatomEnterprises 
+**Contact information:** To find more information about DiatomEnterprises please visit our [home page](www.diatomenterprises.com) or [mobile department](www.diatommobile.com) page.
 
-Contact information:
-
-To find more information about DiatomEnterprises please visit our [home page](www.diatomenterprises.com) or [mobile department](www.diatommobile.com) page.
-
-**Team:**
+**Members:**
 
 _Gleb Barkov_
 
