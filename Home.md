@@ -15,7 +15,7 @@ _Contact information:_
 
 Web:
 www.diatomenterprises.com
-www.diatommobile.com 
+or www.diatommobile.com 
 
 
 ## Community
