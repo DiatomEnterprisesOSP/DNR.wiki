@@ -19,7 +19,7 @@ For Android users [Play Market](https://play.google.com/store/apps/details?id=co
 
 **Members:**
 
-__Gleb Barkov_
+_Gleb Barkov_
 
 [Slava Dubovitsky](https://lv.linkedin.com/in/vyacheslav-dubovitsky-13524016)
 
