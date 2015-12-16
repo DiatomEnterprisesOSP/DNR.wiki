@@ -19,8 +19,7 @@ DiatomEnterprises
 
 _Contact information:_
 
-Web: www.diatomenterprises.com
-or www.diatommobile.com 
+To find more information about DiatomEnterprises please visit our [home page](www.diatomenterprises.com) or [mobile department](www.diatommobile.com).
 
 **Team:**
 
