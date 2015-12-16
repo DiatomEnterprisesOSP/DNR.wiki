@@ -6,7 +6,7 @@ PWOP is an open source project developed by DiatomEnterprises as cross-platform 
 ## Dependencies
 ## License
 
-**MIT License **
+**MIT License**
 
 Copyright (c) 2016 DiatomEnterprises
 
