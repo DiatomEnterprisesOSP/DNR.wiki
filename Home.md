@@ -13,8 +13,9 @@ PWOP is an open source project developed by DiatomEnterprises as cross-platform 
 
 _Contact information:_
 
-Web: www.diatomenterprises.com
-Or: www.diatommobile.com 
+Web:
+www.diatomenterprises.com
+www.diatommobile.com 
 
 
 ## Community
