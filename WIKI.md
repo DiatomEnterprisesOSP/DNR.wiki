@@ -36,9 +36,9 @@ _Evgueny Lemasov_
 
 ## Community
 
-Google group: https://groups.google.com/forum/#!forum/pwop
+[Google groups](https://groups.google.com/forum/#!forum/pwop)
  
-Google+: https://plus.google.com/109933616734471768322
+[Google+](https://plus.google.com/109933616734471768322)
  
 Email: PWOP@diatomenterprises.com 
 
