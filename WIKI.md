@@ -18,6 +18,8 @@ If you are a developer and you are wondering why to join us, please read [this a
 
 [Xamarin.Android/Windows/iOS](https://xamarin.com/platform)
 
+C#
+
 ## License
 
 **MIT License**
