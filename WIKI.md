@@ -5,7 +5,19 @@ PWOP is an open source project developed by [DiatomEnterprises](http://www.diato
 If you are a developer and you are wondering why to join us, please read [this article.](https://github.com/DiatomEnterprisesOSP/PWOP/wiki/Why-To-Join-Us) 
 
 ## Development tools
+
+[Xamarin studio](https://xamarin.com/studio)
+
 ## Dependencies
+
+[Flurry analytics](http://www.flurry.com/solutions/analytics)
+
+[Facebook API](https://developers.facebook.com/)
+
+[MvvmCross](https://github.com/MvvmCross/MvvmCross)
+
+Xamarin.Android/Windows/iOS
+
 ## License
 
 **MIT License**
