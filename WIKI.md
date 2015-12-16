@@ -2,6 +2,8 @@
 
 PWOP is an open source project developed by [DiatomEnterprises](http://www.diatomenterprises.com) as cross-platform mobile application (available also for tablets) made specially to listen podcast's. 
 
+If you are a developer and you are wandering why to join us, please read [this article.](https://github.com/DiatomEnterprisesOSP/PWOP/wiki/Why-To-Join-Us). 
+
 ## Development tools
 ## Dependencies
 ## License
