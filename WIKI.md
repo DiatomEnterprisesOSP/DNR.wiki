@@ -39,7 +39,9 @@ _Artur Sosin_
 
 [Evgueny Lemasov](https://www.linkedin.com/in/lemasov)
 
+[Denis Gorshkov](https://lv.linkedin.com/in/denis-gorshkov-5265649)
 
+[Darja Krizska](https://lv.linkedin.com/in/darja-krizska-73757694) 
 
 ## Community
 
