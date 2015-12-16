@@ -33,8 +33,6 @@ Evgueny Lemasov
 Google group: https://groups.google.com/forum/#!forum/pwop
  
 Google+: https://plus.google.com/109933616734471768322
-
-irc:
  
 Email: PWOP@diatomenterprises.com 
 
