@@ -14,7 +14,7 @@ If you are a developer and you are wondering why to join us, please read [this a
 
 [Facebook API](https://developers.facebook.com/)
 
-[MvvmCross](https://github.com/MvvmCross/MvvmCross)
+[MvvmCross](http://mvvmcross.com/)
 
 [Xamarin.Android/Windows/iOS](https://xamarin.com/platform)
 
