@@ -4,4 +4,4 @@ Practically, we do not have any direct analogues on the IT market today. We are 
 PWOP – is the decent application, that aimed to make…
 
 
-
+How to start? Please read [this article.](https://github.com/DiatomEnterprisesOSP/PWOP/wiki/How-To-Start)
