@@ -6,7 +6,7 @@ If you are a developer and you are wondering why to join us, please read [this a
 
 ## Development tools
 
-[Xamarin studio](https://xamarin.com/studio) or [Visual Studio with special add on ](https://xamarin.com/visual-studio)
+[Xamarin studio](https://xamarin.com/studio) or [Visual Studio](https://xamarin.com/visual-studio)
 
 ## Dependencies
 
