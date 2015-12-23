@@ -18,7 +18,29 @@ If you are a developer and you are wondering why to join us, please read [this a
 
 [Xamarin.Android/Windows/iOS](https://xamarin.com/platform)
 
-C#
+[MetroLog](https://github.com/onovotny/MetroLog)
+
+[Newtonsoft](http://www.newtonsoft.com/json)
+
+[NUnit](http://www.nunit.org/)
+
+[Telerik RadControls WP7/8](http://www.telerik.com/products/windows-phone.aspx)
+
+[Windows.UI.Interactivity](https://github.com/jlaanstra/Windows.UI.Interactivity)
+
+[WinRT Xaml Toolkit](https://winrtxamltoolkit.codeplex.com/)
+
+[WP Image tools](https://github.com/junding214/WP/blob/master/WP7/%E9%BB%84%E9%87%91%E8%A1%8C%E6%83%85/packages/ImageTools.0.3.1/lib/sl40/ImageTools.IO.Gif.XML)
+
+[WP Toolkit](https://phone.codeplex.com/)
+
+[WriteableBitmapEх](https://www.reasoncoresecurity.com/writeablebitmapex.dll-4e75dd5e7e8a2c3234ff4a82f8cedb611c962330.aspx)
+
+[Enterprise Library 5.0](https://www.nuget.org/packages/EnterpriseLibrary.Data/5.0.505)
+
+## Language
+
+**С#**
 
 ## License
 
