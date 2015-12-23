@@ -16,5 +16,7 @@ It’s pretty annoying when you can’t recommend any apps to your dad, just bec
 **It’s using popular new technologies, like Xamarin and Flurry Analitics**
 
 “Uh… why would I care?” I hear you ask in puzzlement. Well, to be pragmatic, because it’ll look good on your resume. We’re all developers with day jobs and we want to practice the skills that will be the most helpful to our careers.
-You can be part of a team of professionals
+
+**You can be part of a team of professionals**
+
 Now that I brought it up- let’s talk about the team. We’re experienced professionals, with several (commercial- a girl’s got to eat!) large projects under our belts. Which means we don’t have drama, and we don’t quit just because we’re bored. If that appeals to you, welcome aboard.
