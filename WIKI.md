@@ -83,7 +83,7 @@ _Artur Sosin_
 
 ## Community
 
-[Google groups](https://groups.google.com/forum/#!forum/pwop)
+[Google groups](https://groups.google.com/forum/#!forum/diatomdnr)
  
 [Google+](https://plus.google.com/109933616734471768322)
 
