@@ -1,6 +1,6 @@
 ## Description
 
-PWOP is an open source project developed by [DiatomEnterprises](http://www.diatomenterprises.com) as cross-platform mobile application (available also for tablets) made specially to listen podcast's. 
+DNR or .NET Rock's is an open source project developed by [DiatomEnterprises](http://www.diatomenterprises.com) as cross-platform mobile application (available also for tablets) made specially to listen podcast's. 
 
 If you are a developer and you are wondering why to join us, please read [this article.](https://github.com/DiatomEnterprisesOSP/PWOP/wiki/So,-you-want-to-write-a-pod-catching-app%3F) 
 
@@ -46,7 +46,7 @@ If you are a developer and you are wondering why to join us, please read [this a
 
 **MIT License**
 
-Copyright (c) 2016 [DiatomEnterprises](http://www.diatomenterprises.com)
+Copyright (c) 2016 [Diatom Enterprises](http://www.diatomenterprises.com)
 
 Permission is hereby granted, free of charge, to any person obtaining a copy of this software and associated documentation files (the "Software"), to deal in the Software without restriction, including without limitation the rights to use, copy, modify, merge, publish, distribute, sublicense, and/or sell copies of the Software, and to permit persons to whom the Software is furnished to do so, subject to the following conditions:
 
@@ -63,7 +63,7 @@ For Android users [Play Market](https://play.google.com/store/apps/details?id=co
 
 ## Team members
 
-**Maintainer:** [DiatomEnterprises](http://www.diatomenterprises.com) 
+**Maintainer:** [Diatom Enterprises](http://www.diatomenterprises.com) 
 
 **Contact information:** To find more information about DiatomEnterprises please visit our [home page](http://www.diatomenterprises.com) or [mobile department](http://www.diatommobile.com) page.
 
