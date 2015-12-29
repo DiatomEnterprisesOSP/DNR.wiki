@@ -1,6 +1,6 @@
 ## Description
 
-DNR or .NET Rock's is an open source project developed by [DiatomEnterprises](http://www.diatomenterprises.com) as cross-platform mobile application (available also for tablets) made specially to listen podcast's. 
+DNR or .NET Rock's is an open source project developed by [Diatom Enterprises](http://www.diatomenterprises.com) as cross-platform mobile application (available also for tablets) made specially to listen podcast's. 
 
 If you are a developer and you are wondering why to join us, please read [this article.](https://github.com/DiatomEnterprisesOSP/PWOP/wiki/So,-you-want-to-write-a-pod-catching-app%3F) 
 
@@ -85,7 +85,7 @@ _Artur Sosin_
 
 [Google groups](https://groups.google.com/forum/#!forum/diatomdnr)
  
-[Google+](https://plus.google.com/109933616734471768322)
+[Google+](https://plus.google.com/u/5/107056782275423169828?hl=en)
 
 [Slack](https://dnr-team.slack.com/)
  
