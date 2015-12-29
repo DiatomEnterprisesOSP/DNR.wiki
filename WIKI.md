@@ -87,8 +87,8 @@ _Artur Sosin_
  
 [Google+](https://plus.google.com/109933616734471768322)
 
-[Slack](https://pwop.slack.com/)
+[Slack](https://dnr-team.slack.com/)
  
-Email: PWOP@diatomenterprises.com 
+Email: dnr@diatomenterprises.com 
 
  
